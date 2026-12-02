@@ -1,0 +1,17 @@
+# Local editor and generated QA files
+.qa_doc/
+.qa_pdf/
+.build_*.py
+~$*.docx
+
+# PostgreSQL backups and local environment files
+*.backup
+*.dump
+*.env
+*.log
+
+# Old draft structure, superseded by 01_schema.sql
+database_structure.sql
+
+# Личная шпаргалка для подготовки, хранится только локально
+/DEFENSE_GUIDE.md
